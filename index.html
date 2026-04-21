@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Knowledge Graph</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="control-panel glass">
+        <div class="panel-header">
+          <p class="eyebrow">Knowledge Cosmos</p>
+          <h1>我的知识图谱</h1>
+          <p class="panel-copy">
+            用天体与卫星的方式整理知识缺口，追踪学习进度，并从 AI 生成新的知识树。
+          </p>
+        </div>
+
+        <section class="panel-section">
+          <div class="section-title-row">
+            <h2>知识树</h2>
+            <button id="create-tree-btn" class="ghost-button" type="button">新建</button>
+          </div>
+          <label class="field-label" for="tree-select">当前知识树</label>
+          <select id="tree-select"></select>
+        </section>
+
+        <section class="panel-section stats-grid">
+          <article class="stat-card">
+            <span>未学习</span>
+            <strong id="stat-not-started">0</strong>
+          </article>
+          <article class="stat-card">
+            <span>学习中</span>
+            <strong id="stat-learning">0</strong>
+          </article>
+          <article class="stat-card">
+            <span>已学完</span>
+            <strong id="stat-mastered">0</strong>
+          </article>
+        </section>
+
+        <section class="panel-section">
+          <h2>当前节点</h2>
+          <div id="node-empty-state" class="empty-card">
+            点击宇宙中的星球节点，就能在这里查看和编辑内容。
+          </div>
+          <form id="node-form" class="node-form hidden">
+            <label class="field-label" for="node-title">名称</label>
+            <input id="node-title" name="title" type="text" />
+
+            <label class="field-label" for="node-description">说明</label>
+            <textarea id="node-description" name="description" rows="4"></textarea>
+
+            <label class="field-label" for="node-status">状态</label>
+            <select id="node-status" name="status">
+              <option value="not_started">未学习</option>
+              <option value="learning">学习中</option>
+              <option value="mastered">已学完</option>
+            </select>
+            <p id="node-status-hint" class="field-note"></p>
+
+            <div class="inline-actions">
+              <button id="enter-node-btn" type="button">进入该节点</button>
+              <button id="add-child-btn" type="button">新增子知识点</button>
+              <button id="delete-node-btn" class="danger" type="button">删除节点</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel-section">
+          <h2>AI 导入</h2>
+          <p class="section-copy">
+            把 AI 生成的 JSON 粘贴进来，或直接上传一个 JSON 文件，快速生成新的知识树。
+          </p>
+          <textarea
+            id="ai-json-input"
+            rows="8"
+            placeholder='粘贴 AI 生成的 JSON，例如 {"title":"前端","children":[...]}'
+          ></textarea>
+          <div class="inline-actions">
+            <button id="import-json-btn" type="button">导入 JSON</button>
+            <label class="upload-button">
+              上传文件
+              <input id="json-file-input" type="file" accept=".json,application/json" hidden />
+            </label>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h2>数据操作</h2>
+          <p class="section-copy">
+            当前数据文件：<code>data/knowledge-graph-data.json</code>
+          </p>
+          <div class="inline-actions wrap">
+            <button id="reload-file-btn" type="button">从文件重载</button>
+            <button id="load-sample-btn" type="button">载入示例</button>
+            <button id="export-json-btn" type="button">导出全部数据</button>
+            <button id="reset-view-btn" type="button">回到根节点</button>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h2>AI Prompt 模版</h2>
+          <p class="prompt-hint">
+            已放在项目里的 <code>prompt-template.md</code>，也可直接复制下面这份。
+          </p>
+          <textarea id="prompt-template" rows="10" readonly></textarea>
+        </section>
+
+        <p id="toast" class="toast" aria-live="polite"></p>
+      </aside>
+
+      <main class="visual-panel">
+        <div class="visual-overlay">
+          <div class="breadcrumb-row">
+            <div id="breadcrumb"></div>
+            <div class="legend">
+              <span><i class="dot gray"></i>未学习</span>
+              <span><i class="dot blue"></i>学习中</span>
+              <span><i class="dot green"></i>已学完</span>
+            </div>
+          </div>
+          <div class="focus-card glass">
+            <p class="eyebrow">当前焦点</p>
+            <h2 id="focus-title">请选择一个知识树</h2>
+            <p id="focus-description">知识点会以天体轨道的形式展开，你可以点击放大、缩小和继续钻取。</p>
+          </div>
+        </div>
+
+        <section id="cosmos-view" class="cosmos-view" aria-label="知识宇宙视图">
+          <div class="starfield"></div>
+          <div id="orbit-system" class="orbit-system"></div>
+        </section>
+      </main>
+    </div>
+
+    <template id="orbit-node-template">
+      <div class="orbit-node-card">
+        <button class="orbit-node" type="button">
+          <span class="node-core"></span>
+          <span class="node-label"></span>
+        </button>
+        <button class="quick-status-btn" type="button"></button>
+      </div>
+    </template>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

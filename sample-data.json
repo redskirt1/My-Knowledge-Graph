@@ -1,0 +1,78 @@
+{
+  "trees": [
+    {
+      "id": "frontend-knowledge-map",
+      "title": "前端工程知识图谱",
+      "description": "从基础语言到工程化与体验设计的完整学习路径。",
+      "status": "learning",
+      "children": [
+        {
+          "id": "html-semantics",
+          "title": "HTML 与语义化",
+          "description": "理解结构、表单、可访问性与 SEO 基础。",
+          "status": "mastered",
+          "children": [
+            {
+              "id": "forms-validation",
+              "title": "表单与校验",
+              "description": "输入组件、原生校验、交互反馈。",
+              "status": "mastered",
+              "children": []
+            },
+            {
+              "id": "accessibility",
+              "title": "可访问性",
+              "description": "ARIA、语义标签、键盘导航。",
+              "status": "learning",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "javascript",
+          "title": "JavaScript",
+          "description": "语言基础、异步、模块化与浏览器运行机制。",
+          "status": "learning",
+          "children": [
+            {
+              "id": "language-core",
+              "title": "语言核心",
+              "description": "作用域、闭包、原型链、this。",
+              "status": "learning",
+              "children": []
+            },
+            {
+              "id": "async-programming",
+              "title": "异步编程",
+              "description": "Promise、async/await、事件循环。",
+              "status": "not_started",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "frontend-engineering",
+          "title": "工程化",
+          "description": "构建、包管理、测试、CI/CD 与部署。",
+          "status": "not_started",
+          "children": [
+            {
+              "id": "build-tools",
+              "title": "构建工具",
+              "description": "Vite、Webpack、打包与模块分析。",
+              "status": "not_started",
+              "children": []
+            },
+            {
+              "id": "automated-testing",
+              "title": "自动化测试",
+              "description": "单元测试、集成测试、端到端测试。",
+              "status": "not_started",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

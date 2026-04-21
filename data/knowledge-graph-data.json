@@ -1,0 +1,760 @@
+{
+  "trees": [
+    {
+      "id": "frontend-knowledge-map",
+      "title": "前端工程知识图谱",
+      "description": "从基础语言到工程化与体验设计的完整学习路径。",
+      "status": "learning",
+      "children": [
+        {
+          "id": "html-semantics",
+          "title": "HTML 与语义化",
+          "description": "理解结构、表单、可访问性与 SEO 基础。",
+          "status": "learning",
+          "children": [
+            {
+              "id": "forms-validation",
+              "title": "表单与校验",
+              "description": "输入组件、原生校验、交互反馈。",
+              "status": "mastered",
+              "children": []
+            },
+            {
+              "id": "accessibility",
+              "title": "可访问性",
+              "description": "ARIA、语义标签、键盘导航。",
+              "status": "learning",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "javascript",
+          "title": "JavaScript",
+          "description": "语言基础、异步、模块化与浏览器运行机制。",
+          "status": "mastered",
+          "children": [
+            {
+              "id": "language-core",
+              "title": "语言核心",
+              "description": "作用域、闭包、原型链、this。",
+              "status": "mastered",
+              "children": []
+            },
+            {
+              "id": "async-programming",
+              "title": "异步编程",
+              "description": "Promise、async/await、事件循环。",
+              "status": "mastered",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "frontend-engineering",
+          "title": "工程化",
+          "description": "构建、包管理、测试、CI/CD 与部署。",
+          "status": "not_started",
+          "children": [
+            {
+              "id": "build-tools",
+              "title": "构建工具",
+              "description": "Vite、Webpack、打包与模块分析。",
+              "status": "not_started",
+              "children": []
+            },
+            {
+              "id": "automated-testing",
+              "title": "自动化测试",
+              "description": "单元测试、集成测试、端到端测试。",
+              "status": "not_started",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8957fbee-be50-4ae9-a64f-f2c2ed03fc71",
+      "title": "机器学习知识体系",
+      "description": "基于课程内容整理的机器学习系统知识结构 ",
+      "status": "learning",
+      "children": [
+        {
+          "id": "38cac4bb-e019-49e3-888e-e1b3a2a23551",
+          "title": "基础概念与学习框架",
+          "description": "机器学习的基本思想、流程与任务类型",
+          "status": "mastered",
+          "children": [
+            {
+              "id": "59a27f30-3b73-4032-8dcd-ee6a71953a04",
+              "title": "机器学习基本概念",
+              "description": "监督学习、非监督学习与基本流程",
+              "status": "mastered",
+              "children": [
+                {
+                  "id": "36c619f9-0a28-424a-8431-985e7d727f45",
+                  "title": "第1课 机器学习基本概念",
+                  "description": "学习问题定义与基本流程",
+                  "status": "mastered",
+                  "children": []
+                },
+                {
+                  "id": "8b13031b-b3c0-4072-8220-dce508687c51",
+                  "title": "第2课 深度学习基本概念",
+                  "description": "神经网络与表示学习基础",
+                  "status": "mastered",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "303c3c4b-bd1c-42a9-8d24-266cc5c92048",
+              "title": "机器学习任务",
+              "description": "分类、回归、生成等任务类型",
+              "status": "mastered",
+              "children": [
+                {
+                  "id": "c7807c64-96d0-4537-9ebd-7082953c73e9",
+                  "title": "第3课 机器学习任务攻略",
+                  "description": "不同任务建模方法",
+                  "status": "mastered",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "62af2552-da99-47b0-824c-137466ed1ada",
+          "title": "神经网络与训练机制",
+          "description": "神经网络训练问题与优化方法",
+          "status": "learning",
+          "children": [
+            {
+              "id": "61e193c3-4f53-4fd7-a219-cb16cea08fd9",
+              "title": "训练问题与优化",
+              "description": "训练难点与优化技巧",
+              "status": "learning",
+              "children": [
+                {
+                  "id": "ec20aac7-2d74-49e9-9790-8acfb6c95d1e",
+                  "title": "第4课 局部最小值与鞍点",
+                  "description": "优化困难分析",
+                  "status": "mastered",
+                  "children": []
+                },
+                {
+                  "id": "ce56f268-5d0a-41bc-8814-6820010108d2",
+                  "title": "第5课 批次与动量",
+                  "description": "优化加速方法",
+                  "status": "mastered",
+                  "children": []
+                },
+                {
+                  "id": "06af1f8b-ac86-41a8-9dad-cf7be3941590",
+                  "title": "第6课 学习率调整",
+                  "description": "自适应学习率方法",
+                  "status": "mastered",
+                  "children": []
+                },
+                {
+                  "id": "3f657edc-2111-4a3f-8f07-f488e542e840",
+                  "title": "第7课 损失函数影响",
+                  "description": "Loss设计与影响",
+                  "status": "mastered",
+                  "children": []
+                },
+                {
+                  "id": "2c488b8f-7351-459a-9d51-dd36ee582c41",
+                  "title": "第8课 批次标准化",
+                  "description": "Batch Normalization",
+                  "status": "learning",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c15d4607-4452-476f-bd57-4611b59e4be6",
+          "title": "深度学习模型结构",
+          "description": "常见神经网络结构与机制",
+          "status": "not_started",
+          "children": [
+            {
+              "id": "e456fd44-baa1-4488-b26a-18c368327ed5",
+              "title": "核心模型",
+              "description": "经典网络结构",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "90e0262b-52f0-4524-adeb-ff25097f1f68",
+                  "title": "第9课 卷积神经网络 CNN",
+                  "description": "图像建模",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "bfc1c3f6-bb19-4437-8bbc-3e1f45461fbc",
+                  "title": "第10课 Self-Attention（上）",
+                  "description": "注意力机制基础",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "bd4f7195-2ed9-472f-9125-b712b035a369",
+                  "title": "第11课 Self-Attention（下）",
+                  "description": "注意力机制进阶",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "3d9e57d0-132a-45ea-97ac-2499875c86bc",
+                  "title": "第12课 Transformer（上）",
+                  "description": "结构与原理",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "c003732f-0424-4f69-a9fc-3bbb40d0fc14",
+                  "title": "第13课 Transformer（下）",
+                  "description": "应用与优化",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6d3c34d8-b350-4b58-8186-44e5749b7bda",
+          "title": "生成模型与表示学习",
+          "description": "用于生成数据与学习表示的模型",
+          "status": "not_started",
+          "children": [
+            {
+              "id": "678c89d3-29f5-4012-82b0-14f976097284",
+              "title": "生成模型",
+              "description": "GAN系列方法",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "71310d4b-496e-4885-9d4a-9fec9dd3afe3",
+                  "title": "第14课 GAN基础",
+                  "description": "基本概念",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "1c6ee0d9-fd79-44ef-a477-79b102d6a801",
+                  "title": "第15课 GAN理论与WGAN",
+                  "description": "理论改进",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "9fd93913-6dd0-4bbb-b3da-7d9e8bbf537b",
+                  "title": "第16课 GAN评估与条件生成",
+                  "description": "模型评估",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "8542970c-fa46-4ef0-a0b4-7698e7119055",
+                  "title": "第17课 CycleGAN",
+                  "description": "图像转换",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "757155b8-dbe3-4814-a2a9-fd057a3cdadb",
+              "title": "自监督与表示学习",
+              "description": "表示学习方法",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "fdf1de27-7789-41c4-9f8a-b87eda915d57",
+                  "title": "第18课 自监督学习概念",
+                  "description": "学习方式",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "c1338d0e-79d6-4176-93ed-5c0ced9009fd",
+                  "title": "第19课 BERT简介",
+                  "description": "语言模型",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "80626f1e-009d-46bd-93e7-88c64fa703ff",
+                  "title": "第20课 BERT扩展",
+                  "description": "应用与分析",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "5f6c7ae9-9b2e-4eef-a6b1-408a8e880763",
+                  "title": "第21课 GPT",
+                  "description": "生成式模型",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "0c8f2c83-f734-4f1d-8c9f-91b9ea9b839a",
+                  "title": "第22课 Auto-encoder基础",
+                  "description": "编码与重构",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "b9ef0124-d1ea-466e-9fff-a8f0605fd404",
+                  "title": "第23课 Auto-encoder应用",
+                  "description": "实际应用",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "28d18cee-f2cc-4637-9fc0-b63e18cfcb01",
+          "title": "模型安全与解释",
+          "description": "鲁棒性与可解释性",
+          "status": "not_started",
+          "children": [
+            {
+              "id": "1ff2c5bf-97c0-4f5d-b594-915d4e4015a7",
+              "title": "安全性",
+              "description": "模型攻击与防御",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "38ccb3b3-a4ad-4ae0-acac-165d3b5bc91e",
+                  "title": "第24课 对抗攻击基础",
+                  "description": "攻击原理",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "3ae25e90-50ee-4b37-a7d8-b58a8d30fa0c",
+                  "title": "第25课 对抗攻击进阶",
+                  "description": "防御方法",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "98d0a0cf-6c95-4b6c-a69e-a59181b7dee6",
+              "title": "可解释性",
+              "description": "模型理解方法",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "ad4c12fb-31b2-4867-b518-4cbba2fcd145",
+                  "title": "第26课 可解释性基础",
+                  "description": "Explainable AI",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "46a50427-e11a-4449-86f8-19bd3f19796e",
+                  "title": "第27课 可解释性方法",
+                  "description": "可视化与分析",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ba2ef9b8-b4c3-438c-a6c1-ccdb08eb3bbd",
+          "title": "强化学习",
+          "description": "基于奖励机制的学习方法",
+          "status": "not_started",
+          "children": [
+            {
+              "id": "376deb9e-a360-4cf7-b698-46b0894ad8c9",
+              "title": "强化学习方法",
+              "description": "核心算法",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "257cc260-8330-443f-9545-667c2b41efb2",
+                  "title": "第28课 强化学习基础",
+                  "description": "基本框架",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "6d8782b8-1c61-434f-9a92-9cacd18c7f81",
+                  "title": "第29课 Policy Gradient",
+                  "description": "策略优化",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "8f4e98ca-0f15-43ae-9abd-9ffd34a24f6c",
+                  "title": "第30课 Actor-Critic",
+                  "description": "混合方法",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "407f2b6d-1758-4e75-a820-e94abe20d0a7",
+                  "title": "第31课 稀疏奖励问题",
+                  "description": "探索问题",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "8a97a0ea-ecf4-45a4-9f9b-49e66736fc2f",
+                  "title": "第32课 逆向强化学习",
+                  "description": "从示范学习",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0c636182-7d73-43bb-9191-23b31fdd7f6b",
+          "title": "泛化与进阶学习",
+          "description": "模型适应能力",
+          "status": "not_started",
+          "children": [
+            {
+              "id": "5e49858d-7555-4da2-aaa5-955a3a0fe258",
+              "title": "迁移与持续学习",
+              "description": "跨任务能力",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "9f84569c-86f2-480f-899a-9e1b9f50d86e",
+                  "title": "第33课 领域自适应",
+                  "description": "Domain Adaptation",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "4d1f351f-606b-45fe-ab33-480ce4c37b89",
+                  "title": "第34课 终身学习问题",
+                  "description": "灾难性遗忘",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "c1ab0d4d-3421-45b0-8eb7-a8011b4a213f",
+                  "title": "第35课 终身学习方法",
+                  "description": "解决方案",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "636d7012-691d-49c1-8778-020872378bd9",
+              "title": "模型效率与学习策略",
+              "description": "效率与泛化",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "420386dd-7c6f-4640-9d93-0f24a4d8cdaa",
+                  "title": "第36课 网络剪枝",
+                  "description": "模型压缩",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "4b578731-0da7-4d8c-94fc-7528a923bc96",
+                  "title": "第37课 网络压缩方法",
+                  "description": "多种压缩技术",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "165b31cc-4b94-43e9-b4ee-2b68d737cba8",
+                  "title": "第38课 元学习基础",
+                  "description": "学习如何学习",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "a5d59b1e-e633-4b27-ad91-cdc7f6a89844",
+                  "title": "第39课 元学习进阶",
+                  "description": "泛化能力",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "ec6e3cf8-a282-4b94-97b1-b2db9b873fca",
+                  "title": "第40课 课程总结",
+                  "description": "整体回顾",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73e950be-4e75-49f9-8ee7-0cbd3d7af6f5",
+      "title": "强化学习知识体系",
+      "description": "系统梳理强化学习从基础到前沿的核心知识结构",
+      "status": "not_started",
+      "children": [
+        {
+          "id": "2da9a2f9-c798-4122-91a6-89f1a248fdaa",
+          "title": "强化学习基础",
+          "description": "理解强化学习基本概念与经典算法框架",
+          "status": "not_started",
+          "children": [
+            {
+              "id": "3a4622a1-fe7a-4c05-9202-1237b4514773",
+              "title": "基础概念",
+              "description": "强化学习的核心思想与问题建模",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "e3129d90-f95d-4df2-ba77-8823a222c3c0",
+                  "title": "初探强化学习",
+                  "description": "强化学习的基本定义、要素与应用场景",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "ffce1753-3f7b-4351-9656-130c265da4d7",
+                  "title": "多臂老虎机问题",
+                  "description": "探索与利用的基本权衡问题",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "f342167d-7d0c-4b92-8aa8-754b64c753de",
+                  "title": "马尔可夫决策过程",
+                  "description": "强化学习的数学建模基础（MDP）",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "96cd0cde-1570-49ea-b42a-9620331892e8",
+              "title": "基础求解方法",
+              "description": "解决强化学习问题的经典算法",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "edd9db01-4605-4664-a013-e407bc32f4e0",
+                  "title": "动态规划算法",
+                  "description": "基于已知模型的策略评估与优化方法",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "623d3ec9-b3b0-49ab-9094-a5774537ee53",
+                  "title": "时序差分算法",
+                  "description": "结合蒙特卡洛与动态规划思想的学习方法",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "9f0ae4b2-2e1f-4bb4-b9ab-93b728be4862",
+                  "title": "Dyna-Q算法",
+                  "description": "结合模型学习与价值更新的算法框架",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7488f29b-9fbb-4cef-8e2b-8062d32690d8",
+          "title": "强化学习进阶",
+          "description": "深度强化学习与策略优化方法",
+          "status": "not_started",
+          "children": [
+            {
+              "id": "2a70ada4-331c-496c-b0ca-86a080af23ca",
+              "title": "价值函数方法",
+              "description": "基于值函数逼近的深度强化学习算法",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "0bdfc5c8-7f76-40d0-b341-1b4b377e80f3",
+                  "title": "DQN算法",
+                  "description": "结合深度神经网络的Q学习方法",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "5c5caddf-57b0-4d03-a891-34a3cdfa0131",
+                  "title": "DQN改进算法",
+                  "description": "如Double DQN、Dueling DQN等优化方法",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "9e301b2e-1337-4d06-8f44-d066e463dbd4",
+              "title": "策略优化方法",
+              "description": "直接优化策略的强化学习方法",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "5cefc548-bf43-4e2b-9401-ee784f7e9738",
+                  "title": "策略梯度算法",
+                  "description": "基于梯度上升优化策略函数",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "50c2edb4-52ca-49c3-a297-df5fc5da1ef5",
+                  "title": "Actor-Critic算法",
+                  "description": "结合策略与价值函数的混合方法",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "18ada365-fb78-4d91-917c-7eafd6363c8a",
+                  "title": "TRPO算法",
+                  "description": "通过信赖域约束优化策略",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "d2fca24c-fc4a-4d08-a4f5-fd032c03c3f0",
+                  "title": "PPO算法",
+                  "description": "简化TRPO的稳定策略优化方法",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "ae6a2535-cd6a-4bed-abee-8d13f8737f2a",
+              "title": "连续动作空间方法",
+              "description": "处理连续控制问题的强化学习算法",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "3ba42fac-9fe6-4d5e-a878-446808ea545b",
+                  "title": "DDPG算法",
+                  "description": "基于确定性策略梯度的算法",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "ef1550b2-6c24-48a1-a64f-b15a7192c9b7",
+                  "title": "SAC算法",
+                  "description": "基于最大熵原理的强化学习方法",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4bebeafb-aaea-4c43-9b76-1de0bdfcc47b",
+          "title": "强化学习前沿",
+          "description": "当前研究热点与扩展方向",
+          "status": "not_started",
+          "children": [
+            {
+              "id": "c34d5c1d-6e17-413e-9515-e8dcdcfaa8ab",
+              "title": "学习范式扩展",
+              "description": "拓展强化学习的学习方式",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "56508128-c9b1-4e42-8db6-c2076f5a8e81",
+                  "title": "模仿学习",
+                  "description": "通过专家示例进行学习",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "a921f34c-995e-4219-b75b-7be4e4e56cbd",
+                  "title": "离线强化学习",
+                  "description": "基于固定数据集进行策略学习",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "acd307a7-49b0-4058-8be9-6236e760b887",
+              "title": "模型与控制方法",
+              "description": "结合环境模型进行决策优化",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "a4d90a42-a5d4-473a-99c4-74f1d537c5f7",
+                  "title": "模型预测控制",
+                  "description": "基于未来预测进行决策优化",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "82eceeeb-e878-4b2a-ba7c-41097fd0bd30",
+                  "title": "基于模型的策略优化",
+                  "description": "利用环境模型提升学习效率",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "acecb946-4074-403b-a4b9-82192f83f9dd",
+              "title": "复杂任务与系统",
+              "description": "面向复杂环境的强化学习扩展",
+              "status": "not_started",
+              "children": [
+                {
+                  "id": "7f057065-1228-4ba8-bd86-d9c302b4e1f4",
+                  "title": "目标导向的强化学习",
+                  "description": "以目标为条件进行策略学习",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "b766b25a-449f-4fd2-b0c9-922039445dd9",
+                  "title": "多智能体强化学习入门",
+                  "description": "多个智能体协作或竞争的基础方法",
+                  "status": "not_started",
+                  "children": []
+                },
+                {
+                  "id": "61a34750-df61-462b-9f0b-8833c4d97b49",
+                  "title": "多智能体强化学习进阶",
+                  "description": "复杂交互与博弈环境下的高级方法",
+                  "status": "not_started",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "ff26d716-ab64-4a74-b922-9de6d8db62e5",
+              "title": "总结与展望",
+              "description": "强化学习的发展趋势与未来方向",
+              "status": "not_started",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
